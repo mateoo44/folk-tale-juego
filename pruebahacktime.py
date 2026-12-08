@@ -5,6 +5,8 @@ puntos = 0
 
 estalisto = input("estas listo para jugar? (y/n)")
 
+if estalisto == "n":
+    print("te pierdes de un muy buen juego")
 if estalisto == "y":
     print("comencemos...")
     print("pregunta 1: ¿cual es la capital de francia?")
@@ -77,6 +79,5 @@ else:
 print("tu puntaje final es: ", puntos, "de 5")
 print("gracias por jugar, hasta la proxima!")   
 
-if estalisto == "n":
-    print("te pierdes de un muy buen juego")
+
     
