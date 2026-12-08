@@ -1,0 +1,5 @@
+Material,Elemento_Base,Presión_GPa,Temperatura_Critica_K
+Grafeno_Dopado_Boro,Carbono,0.0,4.2
+Grafeno_Dopado_Nitrogeno,Carbono,1.5,12.5
+Grafeno_Presurizado,Carbono,10.0,
+Grafeno_Puro,Carbono,0.0,0.0
